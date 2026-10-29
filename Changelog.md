@@ -1,5 +1,9 @@
 Every release of clawd-logs, newest first, as published on [GitHub](https://github.com/itsomidho/clawd-logs/releases).
 
+## v0.2.1 · 2026-10-29
+
+- The band fits its row at any width: the message is cut with … to leave room for the file and line, the count and the buttons, instead of wrapping onto a second line with a gap in the middle.
+
 ## v0.2.0 · 2026-10-28
 
 - With clawd-debug installed, an error that points at a PHP, Python or JavaScript file and line gets a Debug button: it opens the file in the debugger with a breakpoint on that line.

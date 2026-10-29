@@ -1,4 +1,4 @@
-**[clawd-logs](https://github.com/itsomidho/clawd-logs/wiki/)** 0.2.0
+**[clawd-logs](https://github.com/itsomidho/clawd-logs/wiki/)** 0.2.1
 
 - [Installation](https://github.com/itsomidho/clawd-logs/wiki/Installation)
 - [Usage](https://github.com/itsomidho/clawd-logs/wiki/Usage)
