@@ -1,5 +1,9 @@
 Every release of clawd-logs, newest first, as published on [GitHub](https://github.com/itsomidho/clawd-logs/releases).
 
+## v0.2.2 · 2026-10-29
+
+- On a narrow screen the band takes two rows: the message across the first, the file and line, the count and the buttons on the second, so the message is no longer cut to a few words. A wide screen keeps the one row.
+
 ## v0.2.1 · 2026-10-29
 
 - The band fits its row at any width: the message is cut with … to leave room for the file and line, the count and the buttons, instead of wrapping onto a second line with a gap in the middle.
