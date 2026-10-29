@@ -1,0 +1,3 @@
+- Logs are read with `tail -c`, at most 512 KB per check. After a burst larger than that, only the newest part is read.
+- A log that does not exist yet is picked up once it does, as long as its folder exists (`wp-content/`).
+- Nothing leaves your machine: no network, no tools to install.

@@ -1,0 +1,1 @@
+[clawd-logs](https://github.com/itsomidho/clawd-logs) · [releases](https://github.com/itsomidho/clawd-logs/releases) · part of the [clawd family](https://github.com/itsomidho/clawd-logs/wiki/Installation#the-clawd-family) · MIT
